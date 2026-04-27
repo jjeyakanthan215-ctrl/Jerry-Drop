@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+websockets
+zeroconf
+qrcode
+jinja2
+python-multipart
